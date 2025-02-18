@@ -1,39 +1,21 @@
-# UnityPractice-M_StdioLessons2018
+# Unity2D狐狸平台跳跃游戏项目介绍
+#### 游戏背景
+游戏名称：2D平台跳跃游戏
+引擎：Unity
+开发语言：C#（Unity内置支持）
 
-#### 介绍
-{**以下是 Gitee 平台说明，您可以替换此简介**
-Gitee 是 OSCHINA 推出的基于 Git 的代码托管平台（同时支持 SVN）。专为开发者提供稳定、高效、安全的云端软件开发协作平台
-无论是个人、团队、或是企业，都能够用 Gitee 实现代码托管、项目管理、协作开发。企业项目请看 [https://gitee.com/enterprises](https://gitee.com/enterprises)}
+#### 游戏简介
+这是一个简单的2D休闲跳跃游戏，玩家控制一只红色狐狸，通过跳跃和滑行的方式跨越平台之间的空隙，玩家需要避开陷阱和障碍物，安全到达终点。
 
-#### 软件架构
-软件架构说明
+#### 游戏玩法
+控制方式：玩家使用键盘wasd控制狐狸移动。
+跳跃机制：狐狸可以进行跳跃动作，跨越平台之间的距离。
+平台与陷阱：游戏场景中可能有可通行的平台和不可通行的陷阱，玩家需要谨慎跳跃，避免掉入陷阱。
+游戏结束：如果掉入陷阱或超出游戏区域，游戏结束，玩家可能有机会重新开始。
 
+#### 游戏设计思路
+目标：提供一个简单易玩的休闲游戏，适合快速上手，同时具有一定的挑战性。
+视觉效果：使用2D卡通风格的狐狸形象和平台设计，背景可能采用自然风景或抽象图案。
+难度设计：从简单到困难的障碍设置，逐步增加游戏难度，适合不同水平的玩家。
+提示系统：游戏可能提供跳跃提示或安全路径的引导，帮助玩家提升游戏体验。
 
-#### 安装教程
-
-1.  xxxx
-2.  xxxx
-3.  xxxx
-
-#### 使用说明
-
-1.  xxxx
-2.  xxxx
-3.  xxxx
-
-#### 参与贡献
-
-1.  Fork 本仓库
-2.  新建 Feat_xxx 分支
-3.  提交代码
-4.  新建 Pull Request
-
-
-#### 特技
-
-1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
-2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
-3.  你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
-4.  [GVP](https://gitee.com/gvp) 全称是 Gitee 最有价值开源项目，是综合评定出的优秀开源项目
-5.  Gitee 官方提供的使用手册 [https://gitee.com/help](https://gitee.com/help)
-6.  Gitee 封面人物是一档用来展示 Gitee 会员风采的栏目 [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
